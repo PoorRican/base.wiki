@@ -1,7 +1,5 @@
-# base
+# Codebase
 ***
 
-
-## Codebase
-### Models
+## Models
 - [`Monomer`](Monomer)
